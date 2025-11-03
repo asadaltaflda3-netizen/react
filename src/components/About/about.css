@@ -1,0 +1,41 @@
+.about{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+.abtdiv{
+    display: flex;
+    gap: 30px;
+    position: relative;
+    top: 100px;
+    justify-content: center;
+}
+.b1{
+    background-color: yellowgreen;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}
+.b2{
+    background-color:black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}
+.b3{
+    background-color:black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}.b4{
+    background-color:black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}

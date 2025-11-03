@@ -1,0 +1,98 @@
+.h4{
+    color: yellowgreen;
+    /* margin-bottom: 30px; */
+}
+.line{
+    height: 2px; 
+    width: 100px; 
+    background-color: #AFFF3A;
+    position: relative;
+    top: 30px;
+    
+}
+.div{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.h1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    font-size: xx-large;
+    font-weight: bolder;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.images{
+    display: flex;
+    justify-content: space-evenly;
+}
+.s1{
+    color: yellowgreen;
+    margin-top: 70px;
+}
+.s2{
+    /* margin-top: 30px; */
+    color: white;
+    font-weight: bolder;
+    font-size: xx-large;
+}
+.pro1{
+    display: flex;
+    flex-direction: column;
+}
+.img2{
+    height: 550px;
+    width: 600px;
+}
+.pro2{
+    display: flex;
+    flex-direction: column;
+}
+.s01{
+   color: yellowgreen;
+  margin-top: 80px;
+   
+}
+.s02{
+    color: white;
+     font-weight: bolder;
+    font-size: xx-large;
+
+}
+
+.images1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.UI{
+  color: yellowgreen;
+}
+.newdiv{
+    margin-top: 50px;
+}
+.mobile{
+    color: white;
+     color: white;
+     font-weight: bolder;
+    font-size: xx-large;
+}
+.imgpro4{
+    width: 600px;
+    height: 550px;
+}
+.mockup{
+      color: yellowgreen;
+   
+}
+.brand{
+color: white;
+     color: white;
+     font-weight: bolder;
+    font-size: xx-large;
+}
+.new{
+    margin-top: 50px;
+
+}

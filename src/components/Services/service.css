@@ -1,0 +1,37 @@
+.line{
+    height: 2px; 
+    width: 100px; 
+    background-color: #AFFF3A;
+    position: relative;
+    top: 10px;
+    
+}
+.services{
+    color: #AFFF3A;
+    /* margin-top: 15px; */
+}
+.div{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.h1{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-size: xx-large;
+    font-weight: bolder;
+    margin-top: 90px;
+}
+.div1{
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    margin-top: 90px;
+    /* border: 1px solid yellowgreen; */
+    /* padding: 2px; */
+}
+.h01{
+color: #AFFF3A;
+}

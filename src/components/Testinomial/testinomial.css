@@ -1,0 +1,65 @@
+.div0{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.line01{
+ height: 2px; 
+    width: 100px; 
+    background-color: #AFFF3A;
+    position: relative;
+    top: 10px;
+}
+.testinomial{
+    color: #AFFF3A;
+}
+.happy{
+    color: white;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+.man1{
+    width: 100px;
+    height: 100px;
+}
+.p1{
+    color: white;
+     display: flex; 
+     text-align: center; 
+     position: relative;
+     left: 150px;
+     top: 100px;
+    /* justify-content: center; */
+}
+.man2{
+    width: 200px;
+    height: 200px;
+}
+.container1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.john{
+  color: #AFFF3A;
+  position: relative;
+ top: 350px;
+ right: 700px;
+}
+.owner{
+    color: white;
+     position: relative;
+ top: 370px;
+ right: 700px;
+}
+h3{
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 400px;
+}
+
+ 
+    

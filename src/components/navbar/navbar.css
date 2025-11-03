@@ -1,0 +1,33 @@
+.container1{
+  display: flex;
+  justify-content: space-between;
+  position: sticky;
+  top: 0px;
+  z-index: 1000;
+  text-decoration: none;
+  list-style: none;
+}
+.ul{
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  color: white;
+  text-decoration: none;
+
+}
+.li{
+    text-decoration: none;
+    list-style: none;
+    color: white;
+}
+.button{
+  width: 130px;
+  height: 50px;
+  border: none;
+  background-color: greenyellow;
+  border-radius: 10px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}

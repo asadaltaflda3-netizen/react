@@ -1,0 +1,87 @@
+
+
+.con2{
+  margin-top: 7px;
+  margin-left: 20px
+}
+.m{
+  display: flex;
+  display:inline;
+  align-items: center;
+  padding: 6px;
+  border-radius: 50px;
+  width: 20px;
+  background-color:greenyellow;
+  font-family: Arial, Helvetica, sans-serif; 
+ }
+.matias{
+ margin-bottom: 70px;
+  margin-left: 30px; 
+   position: relative;
+  bottom:20px ;
+  left: 28px;
+  font-size: large;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  color: white;
+}
+.li{
+  color: greenyellow;
+}
+hr{
+  width: 300px;
+  position: relative;
+  right: 630px;
+}
+.child1{
+  color: white;
+  transform: rotate(-90deg);
+  position: relative;
+  right:750px ;
+  bottom: 300px;
+  display: flex;
+
+gap: 20px;
+}
+.child2{
+  color: white;
+  position: relative;
+  left: 300px;
+  top: 100px;
+}
+.child3{
+  color: white;
+  position: relative;
+  left: 280px;
+  top: 100px;
+}
+.child4{
+  color: white;
+  position: relative;
+  left: 300px;
+  top: 200px;
+  display: flex;
+  gap: 20px;
+  font-size: x-large;
+}
+.ss1{
+  border: 2px solid white;
+  border-radius: 30px;
+  padding: 4px;
+}
+img{
+  position: relative; 
+
+  top: 50px;
+  height: 350px;
+  width: 300px;
+  border: none;
+}
+.parent{
+  display: flex;
+  gap: 550px;
+}
+.parent2{
+  display: flex;
+  flex-direction: column;
+} 
